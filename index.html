@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopHub - Your Online Store</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm main-nav">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-shopping-bag me-2"></i>ShopHub
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse text-center" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cart.html"><i class="fas fa-shopping-cart"></i> Cart <span class="badge bg-danger">0</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html"><i class="fas fa-user"></i> Login</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admin-login.html">Admin</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero d-flex align-items-center">
+        <div class="container text-center text-lg-start py-5">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold">India’s Fastest Growing Online Store</h1>
+                    <p class="lead mt-3">
+                        Discover electronics, fashion, groceries, accessories, home essentials & more — all at the best prices.
+                    </p>
+
+                    <a href="products.html" class="btn btn-primary btn-lg mt-3">
+                        <i class="fas fa-shopping-cart me-2"></i> Shop Now
+                    </a>
+                </div>
+
+                <div class="col-lg-6 text-center">
+                    <div class="hero-img">
+                        <i class="fas fa-shopping-bags"></i>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 1. CATEGORIES -->
+    <section class="categories py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Shop by Category</h2>
+
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="category-card">
+                        <i class="fas fa-mobile-screen"></i>
+                        <h5>Mobiles</h5>
+                        <p>Smartphones, accessories & more.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="category-card">
+                        <i class="fas fa-laptop"></i>
+                        <h5>Electronics</h5>
+                        <p>Latest gadgets & devices.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="category-card">
+                        <i class="fas fa-shirt"></i>
+                        <h5>Fashion</h5>
+                        <p>Clothing for all ages.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="category-card">
+                        <i class="fas fa-couch"></i>
+                        <h5>Home & Furniture</h5>
+                        <p>Essentials for modern homes.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 2. FEATURED PRODUCTS -->
+    <section class="featured py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Featured Products</h2>
+
+            <div class="row g-4" id="featuredProducts">
+                <!-- JS Will Load Products -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 3. WHY CHOOSE US -->
+    <section class="why-us py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Why Shop With Us?</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-3">
+                    <div class="why-card">
+                        <i class="fas fa-truck-fast"></i>
+                        <h5>Fast Delivery</h5>
+                        <p>Delivery in 2-4 days across India.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="why-card">
+                        <i class="fas fa-shield-halved"></i>
+                        <h5>Secure Payment</h5>
+                        <p>100% secure & safe transactions.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="why-card">
+                        <i class="fas fa-headset"></i>
+                        <h5>24/7 Support</h5>
+                        <p>Always available to help you.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="why-card">
+                        <i class="fas fa-tags"></i>
+                        <h5>Best Prices</h5>
+                        <p>Unbeatable deals & discounts.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. CUSTOMER REVIEWS -->
+    <section class="reviews py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Customer Reviews</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="review-card">
+                        <p>“Amazing products! Great service and fast delivery.”</p>
+                        <h6>- Riya Sharma</h6>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="review-card">
+                        <p>“Loved the quality. Best online shopping experience ever.”</p>
+                        <h6>- Arjun Verma</h6>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="review-card">
+                        <p>“Products delivered exactly as shown—highly recommended!”</p>
+                        <h6>- Priya Patel</h6>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. LATEST DEALS -->
+    <section class="deals py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-4">Today’s Best Offers</h2>
+            <p class="text-center mb-4 text-muted">Grab amazing deals before they expire!</p>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="deal-card">
+                        <h5>Electronics Super Sale</h5>
+                        <p>Up to 60% OFF on mobiles & gadgets.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="deal-card">
+                        <h5>Fashion Mega Offer</h5>
+                        <p>Buy 1 Get 1 FREE on top brands.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="deal-card">
+                        <h5>Kitchen Essentials</h5>
+                        <p>Up to 50% OFF on cookware sets.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 6. TOP BRANDS -->
+    <section class="brands py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Top Brands We Offer</h2>
+
+            <div class="brand-logos">
+                <span>Samsung</span>
+                <span>Apple</span>
+                <span>Puma</span>
+                <span>LG</span>
+                <span>Boat</span>
+                <span>Lenovo</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 7. NEWSLETTER -->
+    <section class="newsletter py-5">
+        <div class="container text-center">
+
+            <h2 class="fw-bold mb-3">Stay Updated!</h2>
+            <p class="text-muted">Subscribe to receive latest offers and new product updates.</p>
+
+            <div class="d-flex justify-content-center mt-4">
+                <input type="email" class="form-control w-50 me-2" placeholder="Enter your email">
+                <button class="btn btn-primary">Subscribe</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer pt-4 pb-3">
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-md-4">
+                    <h5>About ShopHub</h5>
+                    <p>
+                        ShopHub is India’s most trusted online marketplace offering secure payment, fast delivery, and best-in-class product selection.
+                    </p>
+                </div>
+
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="cart.html">Cart</a></li>
+                        <li><a href="login.html">Login</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h5>Follow Us</h5>
+                    <div class="social-links">
+                        <i class="fab fa-facebook"></i>
+                        <i class="fab fa-twitter"></i>
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </div>
+
+            </div>
+
+            <hr>
+            <p class="text-center">© 2024 ShopHub. All rights reserved.</p>
+
+        </div>
+    </footer>
+
+</body>
+</html>

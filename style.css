@@ -1,0 +1,115 @@
+/* GLOBAL */
+body {
+    background: #fafafa;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+}
+
+/* NAVBAR */
+.main-nav {
+    background: #1c1c1c;
+}
+
+.nav-link {
+    color: #fff !important;
+}
+
+.nav-link:hover {
+    color: #f8d210 !important;
+}
+
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(90deg, #ff5722, #ff9800);
+    color: #fff;
+    padding: 100px 0;
+}
+
+.hero-img i {
+    font-size: 180px;
+    opacity: 0.9;
+}
+
+/* CATEGORY CARDS */
+.category-card {
+    padding: 25px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-7px);
+}
+
+.category-card i {
+    font-size: 45px;
+    color: #ff5722;
+}
+
+/* WHY US */
+.why-card {
+    text-align: center;
+    padding: 30px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.why-card i {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #ff9800;
+}
+
+/* REVIEWS */
+.review-card {
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* DEALS */
+.deal-card {
+    padding: 25px;
+    background: #fff3e0;
+    border-radius: 12px;
+    text-align: center;
+    border: 2px solid #ff9800;
+}
+
+/* BRANDS */
+.brand-logos {
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* NEWSLETTER */
+.newsletter {
+    background: #ffe0b2;
+}
+
+.newsletter input {
+    border-radius: 5px;
+}
+
+/* FOOTER */
+.footer {
+    background: #1c1c1c;
+    color: #fff;
+}
+
+.footer a {
+    color: #e0e0e0;
+}
+
+.social-links i {
+    margin-right: 12px;
+    font-size: 22px;
+}
